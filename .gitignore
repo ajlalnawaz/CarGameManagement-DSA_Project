@@ -422,5 +422,16 @@ FodyWeavers.xsd
 *.msm
 *.msp
 
+# game data files created when the program runs
+players.txt
+cars.txt
+tracks.txt
+races.txt
+admin.txt
+time_scores_*.txt
+
+# compiled program
+*.exe
+
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
